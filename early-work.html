@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <script>try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
+  <meta name="theme-color" content="#111216">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Early work: senior honors project from high school · Margot Mitchell</title>
+  <meta name="description" content="Margot Mitchell’s senior honors project from high school (January 2021): ten poems about untranslatable words, exploring whether language shapes thought.">
+  <meta property="og:title" content="Early work: senior honors project from high school · Margot Mitchell">
+  <meta property="og:description" content="Poetry &amp; Linguistics: Lost &amp; Found in Translation (January 2021), a high-school project writing ten poems about untranslatable words.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2317191e'/%3E%3Cline x1='7' y1='24' x2='25' y2='8' stroke='%238ea6ff' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='10' y1='12' x2='17' y2='19' stroke='%23ff8a6b' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
+  <style>
+    /* ---------------- Early work page ----------------
+       Shared styles are in site.css; these are only for this page. */
+    .ew-intro { max-width: var(--measure); color: var(--ink-2); }
+    .ew-intro strong { color: var(--ink); font-weight: 600; }
+    .ew-words { list-style: none; padding: 0; margin: 1.75rem 0 0; display: flex; flex-wrap: wrap; gap: 0.5rem; max-width: 46rem; }
+    .ew-words li { margin: 0; padding: 0.35rem 0.75rem; border: 1px solid var(--line-2); border-radius: 999px; background: var(--surface); font-size: 0.95rem; }
+    .ew-words em { font-style: italic; color: var(--ink); }
+    .ew-words span { color: var(--ink-3); font-size: 0.85rem; margin-left: 0.3rem; }
+
+    .deck-head { margin: 3.5rem 0 0.5rem; }
+    .deck-head h4 { font-size: clamp(1.35rem, 2.8vw, 1.7rem); margin-bottom: 0.5rem; }
+    .deck-head p { color: var(--ink-2); max-width: var(--measure); margin: 0; }
+
+    .slide-row {
+      display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 2.75rem;
+      align-items: start; padding: 2.5rem 0; border-top: 1px solid var(--line); scroll-margin-top: 4.5rem;
+    }
+    .slide-row:last-child { border-bottom: 1px solid var(--line); }
+    .slide-row .slide { margin: 0; position: sticky; top: 5.25rem; }
+    .slide-row .zoom { border-radius: 12px; box-shadow: var(--shadow); background: var(--surface); }
+    .notes .kicker { margin-bottom: 0.4rem; }
+    .notes .kicker .of { color: var(--ink-3); }
+    .notes h5 { font-size: clamp(1.25rem, 2.2vw, 1.5rem); line-height: 1.25; margin-bottom: 0.85rem; }
+    .notes ul { color: var(--ink-2); padding-left: 1.1rem; margin: 0; }
+    .notes li { margin-bottom: 0.6rem; }
+    .notes li:last-child { margin-bottom: 0; }
+    .notes em { font-style: italic; }
+    /* While scrolling on a wide screen, the slide you're on stays bright and the others fade back */
+    @media (min-width: 901px) {
+      .deck.js-on .notes { opacity: 0.42; transition: opacity 0.35s ease; }
+      .deck.js-on .slide-row.is-active .notes { opacity: 1; }
+    }
+    @media (max-width: 900px) {
+      .slide-row { grid-template-columns: 1fr; gap: 1.25rem; padding: 2rem 0; }
+      .slide-row .slide { position: static; }
+    }
+    .deck-progress {
+      position: fixed; left: 0; right: 0; top: 3.75rem; height: 2px; z-index: 19; pointer-events: none;
+      background: linear-gradient(90deg, var(--between), var(--within));
+      transform: scaleX(0); transform-origin: left center; opacity: 0; transition: opacity 0.25s;
+    }
+    .deck-progress.on { opacity: 1; }
+    .back-link { display: inline-block; margin-top: 2.5rem; font-size: 0.95rem; }
+
+  </style>
+</head>
+<body>
+
+  <header class="topbar" id="top">
+    <div class="wrap">
+      <a class="brand" href="index.html">Margot Mitchell</a>
+      <nav class="nav" aria-label="Pages">
+        <a href="index.html">About</a>
+        <a href="experience.html">Research</a>
+        <a href="papers.html">Papers</a>
+        <a href="interests.html">Interests</a>
+        <a href="misc-public.html">Misc</a>
+        <a href="cv.html">CV</a>
+      </nav>
+    </div>
+  </header>
+  <div class="deck-progress" aria-hidden="true"></div>
+
+  <main>
+    <section class="hero page-intro">
+      <div class="wrap">
+        <p class="kicker">Misc</p>
+        <h1>Early work: senior honors project from high school</h1>
+      </div>
+    </section>
+
+    <section class="block ew-project" id="high-school">
+      <div class="wrap">
+        <div class="ew-part" id="poetry-linguistics">
+        <p class="kicker">January 2021 <span class="accent">·</span> Senior-year January project</p>
+        <h3>Poetry &amp; Linguistics: Lost &amp; Found in Translation</h3>
+        <p class="ew-sub">Ten poems, each interpreting a word from another language that has no English translation.</p>
+
+        <div class="ew-intro">
+          <p>I first came across the Sapir–Whorf hypothesis, the idea that the language you speak shapes how you think, in AP Psychology. For my senior-year January project, I tried testing it on myself: I chose ten words from ten languages that have no English translation, and wrote a poem interpreting each one.</p>
+          <p>Along the way I read the linguistic-relativity debate, from Sapir and Whorf to Steven Pinker's case against them; corresponded with Samantha Schnee, a Spanish–English literary translator, about what gets lost in translation; and looked for native speakers' explanations of what each word means and why it matters in its culture.</p>
+          <p><strong>What I found:</strong> the untranslatable words weren't untranslatable ideas. I could relate to every one of them, if only as a tourist. I concluded that language is less of a prison than a tool.</p>
+        </div>
+
+        <ul class="ew-words" aria-label="The ten words">
+            <li><em>Kintsukuroi</em><span>Japanese</span></li>
+            <li><em>Goya</em><span>Urdu</span></li>
+            <li><em>Kefi</em><span>Greek</span></li>
+            <li><em>Duende</em><span>Spanish</span></li>
+            <li><em>Koyaanisqatsi</em><span>Hopi</span></li>
+            <li><em>Xiao shun</em><span>Mandarin</span></li>
+            <li><em>Saudade</em><span>Portuguese</span></li>
+            <li><em>Inshallah</em><span>Arabic</span></li>
+            <li><em>Kalpa</em><span>Sanskrit</span></li>
+            <li><em>Weltschmerz</em><span>German</span></li>
+        </ul>
+
+        <div class="deck-head">
+          <p class="kicker">The presentation</p>
+          <h4>Slides &amp; speaker notes</h4>
+          <p>All 24 slides, with my speaker notes alongside, lightly edited from the originals. Click a slide to enlarge it.</p>
+        </div>
+
+        <div class="deck">
+          <article class="slide-row" id="slide-1">
+            <figure class="slide">
+              <button class="zoom" type="button" data-zoom="early-work/high-school/january-project/img/slides/slide-01.webp" data-caption="Slide 1 of 24: Poetry & Linguistics: Lost & Found in Translation">
+                <img src="early-work/high-school/january-project/img/slides/slide-01.webp" alt="Title slide: Poetry and Linguistics, Lost and Found in Translation, Margot Mitchell, over a wireframe drawing of a human head." width="1600" height="900" loading="eager" decoding="async">
+                <span class="hint">Click to enlarge</span>
+              </button>
+            </figure>
+            <div class="notes">
+              <p class="kicker">Slide 1 <span class="of">/ 24</span></p>
+              <h5>Poetry &amp; Linguistics: Lost &amp; Found in Translation</h5>
+            </div>
+          </article>
+          <article class="slide-row" id="slide-2">
+            <figure class="slide">
+              <button class="zoom" type="button" data-zoom="early-work/high-school/january-project/img/slides/slide-02.webp" data-caption="Slide 2 of 24: A collection of 10">
+                <img src="early-work/high-school/january-project/img/slides/slide-02.webp" alt="A collection of 10: 10 words, 10 languages, 10 poems. The words are kintsukuroi, goya, kefi, duende, koyaanisqatsi, xiao shun, saudade, inshallah, kalpa, and weltschmerz." width="1600" height="900" loading="eager" decoding="async">
+                <span class="hint">Click to enlarge</span>
+              </button>
+            </figure>
+            <div class="notes">
+              <p class="kicker">Slide 2 <span class="of">/ 24</span></p>
+              <h5>A collection of 10</h5>
+              <ul>
+                <li>I wrote a collection of 10 poems centered on 10 words.</li>
+                <li>Each word comes from a language other than English and has no English translation. English is my only native language, so each poem is my subjective interpretation based on my English descriptions of the word: all that is available to me as an outsider.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="slide-row" id="slide-3">
+            <figure class="slide">
+              <button class="zoom" type="button" data-zoom="early-work/high-school/january-project/img/slides/slide-03.webp" data-caption="Slide 3 of 24: Why?">
+                <img src="early-work/high-school/january-project/img/slides/slide-03.webp" alt="Why? 1) Particulars suggest unique cultural aspects. 2) Ongoing linguistic debate: does language shape thought, or does thought shape language? 3) Poetry: where language and thought interact." width="1600" height="900" loading="lazy" decoding="async">
+                <span class="hint">Click to enlarge</span>
+              </button>
+            </figure>
+            <div class="notes">
+              <p class="kicker">Slide 3 <span class="of">/ 24</span></p>
+              <h5>Why?</h5>
+              <ul>
+                <li>I am interested in untranslatable words, and in what linguists call the “particulars” of language: things that are unique to one language and absent from others.</li>
+                <li>I'm fascinated by the ongoing debate over whether language shapes thought, or thought shapes language.</li>
+                <li>Why poetry? Because it's where language and thought interact most intimately.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="slide-row" id="slide-4">
+            <figure class="slide">
+              <button class="zoom" type="button" data-zoom="early-work/high-school/january-project/img/slides/slide-04.webp" data-caption="Slide 4 of 24: What is snow?">
+                <img src="early-work/high-school/january-project/img/slides/slide-04.webp" alt="What is snow? In English, snow is snow. In Inuit, there are 40 to 50 words that mean snow." width="1600" height="900" loading="lazy" decoding="async">
+                <span class="hint">Click to enlarge</span>
+              </button>
+            </figure>
+            <div class="notes">
+              <p class="kicker">Slide 4 <span class="of">/ 24</span></p>
+              <h5>What is snow?</h5>
+              <ul>
+                <li>To show what I mean by “particulars,” take the word <em>snow</em>.</li>
+                <li>English has one word for snow, but the Inuit language, spoken by groups living in the Arctic, has 40–50 words for snow.</li>
+                <li>Both languages recognize snow, but English doesn't embed the same level of descriptiveness when it comes to categories of snow, which suggests these distinctions may not be equally culturally significant or relevant.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="slide-row" id="slide-5">
+            <figure class="slide">
+              <button class="zoom" type="button" data-zoom="early-work/high-school/january-project/img/slides/slide-05.webp" data-caption="Slide 5 of 24: The Sapir–Whorf hypothesis (1929)">
+                <img src="early-work/high-school/january-project/img/slides/slide-05.webp" alt="Sapir-Whorf Hypothesis (1929), with photos of Edward Sapir and Benjamin Lee Whorf and the Whorf quote: language is not simply a reporting device for experience but a defining framework of it." width="1600" height="900" loading="lazy" decoding="async">
+                <span class="hint">Click to enlarge</span>
+              </button>
+            </figure>
+            <div class="notes">
+              <p class="kicker">Slide 5 <span class="of">/ 24</span></p>
+              <h5>The Sapir–Whorf hypothesis (1929)</h5>
+              <ul>
+                <li>This connects directly to a long-running debate that began with the Sapir–Whorf hypothesis, first proposed in 1929 by Edward Sapir and his student Benjamin Lee Whorf.</li>
+                <li>Its strong form, <strong>linguistic determinism</strong>, says the language you speak determines how you think. Its weaker form, <strong>linguistic relativity</strong>, says language influences thought but doesn't fully determine it.</li>
+                <li>Sapir and Whorf believed the “particulars” of languages are so large that speakers of different languages experience the world and think in profoundly different ways.</li>
+                <li>One of their studies was an in-depth case study of the Hopi tribe in northeastern Arizona. They described Hopi as a timeless language, with no tenses, found a relationship between that and how the Hopi understood time as a culture, and took it as evidence that language plays a central role in shaping thought.</li>
+                <li>In another study, speakers of different languages reported how many bands they saw in a rainbow. There's no objectively correct number, and speakers of languages with more, and more specific, color names reported more bands: another example of language shaping perception.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="slide-row" id="slide-6">
+            <figure class="slide">
+              <button class="zoom" type="button" data-zoom="early-work/high-school/january-project/img/slides/slide-06.webp" data-caption="Slide 6 of 24: Sapir–Whorf since 1929">
+                <img src="early-work/high-school/january-project/img/slides/slide-06.webp" alt="Sapir-Whorf Hypothesis (1929), continued: abandoned to some extent, but small differences do exist; example, Peterson and Siegal's study. With a comic strip and the quote: there is no limit to the structural diversity of languages." width="1600" height="900" loading="lazy" decoding="async">
+                <span class="hint">Click to enlarge</span>
+              </button>
+            </figure>
+            <div class="notes">
+              <p class="kicker">Slide 6 <span class="of">/ 24</span></p>
+              <h5>Sapir–Whorf since 1929</h5>
+              <ul>
+                <li>Since 1929, many psychologists and linguists have tried to support and refute the theory, and the original extent to which it said language influences thought has largely been discredited.</li>
+                <li>All languages roughly translate, and there seem to be structural universals across languages, against Sapir and Whorf's idea that “there is no limit to the structural diversity of languages.”</li>
+                <li>But some degree of linguistic relativity has been supported many times.</li>
+                <li>Peterson and Siegal, for example, found that deaf children of deaf parents, who grew up surrounded by complex ASL, were far better at seeing complex relationships and solving problems than deaf children of hearing parents, who grew up in a more fragmented, simpler language environment.</li>
+                <li>So language does influence our thinking, at least to some degree.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="slide-row" id="slide-7">
+            <figure class="slide">
+              <button class="zoom" type="button" data-zoom="early-work/high-school/january-project/img/slides/slide-07.webp" data-caption="Slide 7 of 24: Steven Pinker">
+                <img src="early-work/high-school/january-project/img/slides/slide-07.webp" alt="Steven Pinker: refutes linguistic determinism and relativity; The Language Instinct (1994); language as an evolutionary tool, not a cultural invention; agrees with Chomsky's universal grammar; Mentalese shapes language. With his photo and a quote from The Language Instinct." width="1600" height="900" loading="lazy" decoding="async">
+                <span class="hint">Click to enlarge</span>
+              </button>
+            </figure>
+            <div class="notes">
+              <p class="kicker">Slide 7 <span class="of">/ 24</span></p>
+              <h5>Steven Pinker</h5>
+              <ul>
+                <li>At the other end of the debate are universalists like Steven Pinker, who rejects linguistic determinism and relativity.</li>
+                <li>His 1994 book <em>The Language Instinct</em> argues that language is a biological, evolutionary tool more than a cultural invention, as Sapir and Whorf claimed.</li>
+                <li>That fits Noam Chomsky's theory of universal grammar: there are structural commonalities across all languages, and human brains seem genetically wired to learn language. Some components of language seem innate, independent of sensory or cultural experience.</li>
+                <li>Pinker argues that everyone thinks in a universal “language of thought,” which he calls Mentalese, rather than in their own specific language.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="slide-row" id="slide-8">
+            <figure class="slide">
+              <button class="zoom" type="button" data-zoom="early-work/high-school/january-project/img/slides/slide-08.webp" data-caption="Slide 8 of 24: Poetry">
+                <img src="early-work/high-school/january-project/img/slides/slide-08.webp" alt="Poetry: the intersection of expressive, externalized language and the internal world; it challenges the boundaries and capabilities of language. With a page from a poetry collection." width="1600" height="900" loading="lazy" decoding="async">
+                <span class="hint">Click to enlarge</span>
+              </button>
+            </figure>
+            <div class="notes">
+              <p class="kicker">Slide 8 <span class="of">/ 24</span></p>
+              <h5>Poetry</h5>
+              <ul>
+                <li>I used poetry as a lens on this debate because it's where language and cognition come together.</li>
+                <li>Poetry is all about challenging the limits of language: seeing how precisely we can use words to convey what we feel.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="slide-row" id="slide-9">
+            <figure class="slide">
+              <button class="zoom" type="button" data-zoom="early-work/high-school/january-project/img/slides/slide-09.webp" data-caption="Slide 9 of 24: But what is poetry?">
+                <img src="early-work/high-school/january-project/img/slides/slide-09.webp" alt="But what is poetry? With a quote by Alicia N. Green: poetry is all about encapsulating raw emotion into words in such a way that it's released and felt with the soul every time it's read." width="1600" height="900" loading="lazy" decoding="async">
+                <span class="hint">Click to enlarge</span>
+              </button>
+            </figure>
+            <div class="notes">
+              <p class="kicker">Slide 9 <span class="of">/ 24</span></p>
+              <h5>But what is poetry?</h5>
+              <ul>
+                <li>It's easy to be unsure what exactly makes something poetry.</li>
+                <li>Essentially, poetry is using language, paying specific attention to which words are used and how, to convey emotion.</li>
+                <li>It's about making the abstract contents of our minds concrete and visible to others.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="slide-row" id="slide-10">
+            <figure class="slide">
+              <button class="zoom" type="button" data-zoom="early-work/high-school/january-project/img/slides/slide-10.webp" data-caption="Slide 10 of 24: Poetry's history">
+                <img src="early-work/high-school/january-project/img/slides/slide-10.webp" alt="Poetry's History: predates written text, oral in earliest forms, close ties to music, developed independently in different cultures: the Greek Iliad, the Sumerian Gilgamesh, the Sanskrit Ramayana and Mahabharata. With book covers." width="1600" height="900" loading="lazy" decoding="async">
+                <span class="hint">Click to enlarge</span>
+              </button>
+            </figure>
+            <div class="notes">
+              <p class="kicker">Slide 10 <span class="of">/ 24</span></p>
+              <h5>Poetry's history</h5>
+              <ul>
+                <li>Poetry has been with humans even longer than written language. It started with rhythm and music, and the oral passing-down of stories.</li>
+                <li>Once written language evolved, narrative poetry developed, starting with epics: long, dense poems.</li>
+                <li>The first work considered poetry was the Sumerian epic <em>Gilgamesh</em>, and Greek and Sanskrit epics followed.</li>
+                <li>Over the past several centuries, poetry in the West has largely conveyed individual and cultural emotional reactions to worldly realities and changes. Romantic poets, for example, pushed back against industrialization and urbanization and called for a celebration of nature and the simple “good old days.”</li>
+              </ul>
+            </div>
+          </article>
+          <article class="slide-row" id="slide-11">
+            <figure class="slide">
+              <button class="zoom" type="button" data-zoom="early-work/high-school/january-project/img/slides/slide-11.webp" data-caption="Slide 11 of 24: Do people even read poetry anymore?">
+                <img src="early-work/high-school/january-project/img/slides/slide-11.webp" alt="Do people even read poetry anymore? Two line charts: a 2015 Washington Post chart showing fewer people reading poetry, and a 2018 Quartz chart showing the share of Americans who read a poem in the past year rising again." width="1600" height="900" loading="lazy" decoding="async">
+                <span class="hint">Click to enlarge</span>
+              </button>
+            </figure>
+            <div class="notes">
+              <p class="kicker">Slide 11 <span class="of">/ 24</span></p>
+              <h5>Do people even read poetry anymore?</h5>
+              <ul>
+                <li>Today, poetry doesn't seem as central to our culture as it once was.</li>
+                <li>In 2015, the share of Americans who reported reading poetry in the past year was low: 6.7%.</li>
+                <li>But by 2018, that number had jumped to 12%.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="slide-row" id="slide-12">
+            <figure class="slide">
+              <button class="zoom" type="button" data-zoom="early-work/high-school/january-project/img/slides/slide-12.webp" data-caption="Slide 12 of 24: Instapoets">
+                <img src="early-work/high-school/january-project/img/slides/slide-12.webp" alt="Bar chart from a 2017 NPD article, Instapoets Rekindling U.S. Poetry Book Sales: U.S. print poetry sales from 2013 to 2017, with 21 percent compound annual growth driven by Instapoets." width="1600" height="900" loading="lazy" decoding="async">
+                <span class="hint">Click to enlarge</span>
+              </button>
+            </figure>
+            <div class="notes">
+              <p class="kicker">Slide 12 <span class="of">/ 24</span></p>
+              <h5>Instapoets</h5>
+              <ul>
+                <li>According to this chart, some of that increase can be attributed to social media and the rise of “Instapoets”: poets who write their work to be shared online.</li>
+                <li>Social media has made poetry, like everything else, more accessible.</li>
+                <li>The percentage is still low, but the rise due to Instagram suggests to me that people will gravitate toward poetry if it's available and socially relevant.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="slide-row" id="slide-13">
+            <figure class="slide">
+              <button class="zoom" type="button" data-zoom="early-work/high-school/january-project/img/slides/slide-13.webp" data-caption="Slide 13 of 24: Why poetry lasts">
+                <img src="early-work/high-school/january-project/img/slides/slide-13.webp" alt="If poetry is accessible and socially relevant, people will read it. Because poetry has a unique ability to capture the things we don't know how to put into words." width="1600" height="900" loading="lazy" decoding="async">
+                <span class="hint">Click to enlarge</span>
+              </button>
+            </figure>
+            <div class="notes">
+              <p class="kicker">Slide 13 <span class="of">/ 24</span></p>
+              <h5>Why poetry lasts</h5>
+              <ul>
+                <li>Poetry has stayed constant through history, and people keep gravitating to it, probably because it serves a very important function: it puts into words things we didn't know how to say.</li>
+                <li>It's a natural companion to language, and it will follow humans even as the world changes, to compensate for the rigidity of language.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="slide-row" id="slide-14">
+            <figure class="slide">
+              <button class="zoom" type="button" data-zoom="early-work/high-school/january-project/img/slides/slide-14.webp" data-caption="Slide 14 of 24: The linguistic void">
+                <img src="early-work/high-school/january-project/img/slides/slide-14.webp" alt="The Linguistic Void, written in a black circle over an image of a galaxy." width="1600" height="900" loading="lazy" decoding="async">
+                <span class="hint">Click to enlarge</span>
+              </button>
+            </figure>
+            <div class="notes">
+              <p class="kicker">Slide 14 <span class="of">/ 24</span></p>
+              <h5>The linguistic void</h5>
+              <ul>
+                <li>Not being able to express what we want to can be explained by the idea of the <strong>linguistic void</strong>: we lack ways to say certain things.</li>
+                <li>Untranslatable words bring us face-to-face with the void.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="slide-row" id="slide-15">
+            <figure class="slide">
+              <button class="zoom" type="button" data-zoom="early-work/high-school/january-project/img/slides/slide-15.webp" data-caption="Slide 15 of 24: The Bureau of Linguistical Reality">
+                <img src="early-work/high-school/january-project/img/slides/slide-15.webp" alt="Bureau of Linguistical Reality project: founded by Heidi Quante and Alicia Escott to fill the linguistic void as the world changes technologically and environmentally. With a screenshot of the coined word gwilt." width="1600" height="900" loading="lazy" decoding="async">
+                <span class="hint">Click to enlarge</span>
+              </button>
+            </figure>
+            <div class="notes">
+              <p class="kicker">Slide 15 <span class="of">/ 24</span></p>
+              <h5>The Bureau of Linguistical Reality</h5>
+              <ul>
+                <li>Two women, Heidi Quante and Alicia Escott, founded a project six years before this talk called the Bureau of Linguistical Reality.</li>
+                <li>Recognizing that we have linguistic voids, their goal is to fill them by creating new vocabulary for the rapidly changing technological and environmental landscape of the modern world, because our language hasn't adapted to these changes.</li>
+                <li>Take the word <em>gwilt</em>: a combination of <em>guilt</em> and <em>wilt</em>, it's the guilt of letting your plants wilt to conserve water.</li>
+                <li>So the linguistic void is clearly real, and we're clearly limited somehow by language. But knowing that doesn't tell us how much those limits actually affect us.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="slide-row" id="slide-16">
+            <figure class="slide">
+              <button class="zoom" type="button" data-zoom="early-work/high-school/january-project/img/slides/slide-16.webp" data-caption="Slide 16 of 24: Samantha Schnee, translator">
+                <img src="early-work/high-school/january-project/img/slides/slide-16.webp" alt="Samantha Schnee, with a Spanish-English dictionary and two of her quotes: languages have different personalities so the tone will never be precisely the same, and you always lose things in translation, for example there is no ideal translation for duende." width="1600" height="900" loading="lazy" decoding="async">
+                <span class="hint">Click to enlarge</span>
+              </button>
+            </figure>
+            <div class="notes">
+              <p class="kicker">Slide 16 <span class="of">/ 24</span></p>
+              <h5>Samantha Schnee, translator</h5>
+              <ul>
+                <li>I found Samantha Schnee, who translates poetry and fiction from Spanish to English, and we corresponded over email. I asked what it's like to actively translate between two languages, and what she thinks about some of these philosophical questions about language.</li>
+                <li>We talked about how languages have different personalities, so the tone is never exactly the same.</li>
+                <li>She said things are “always lost in translation,” but that these are particular details; the general meaning is always translatable.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="slide-row" id="slide-17">
+            <figure class="slide">
+              <button class="zoom" type="button" data-zoom="early-work/high-school/january-project/img/slides/slide-17.webp" data-caption="Slide 17 of 24: How to relate to “foreign” ideas">
+                <img src="early-work/high-school/january-project/img/slides/slide-17.webp" alt="How to Relate to Foreign Ideas: had to experience the meaning of the words; how to feel duende, the inexplicable melancholy we feel when moved by certain works of art; not really foreign ideas, as a tourist. With Picasso's Femme aux Bras Croisés (1901 to 1902)." width="1600" height="900" loading="lazy" decoding="async">
+                <span class="hint">Click to enlarge</span>
+              </button>
+            </figure>
+            <div class="notes">
+              <p class="kicker">Slide 17 <span class="of">/ 24</span></p>
+              <h5>How to relate to “foreign” ideas</h5>
+              <ul>
+                <li>When I began writing my own poems, the biggest challenge was figuring out how to relate to these words.</li>
+                <li>I read many sources, especially native speakers explaining each word's meaning, usage, and cultural significance. I deliberately chose words tied to particular beliefs or traditions, so I could see connections between a language's words and its culture.</li>
+                <li>I had to relate to each word: either have a meaningful experience of it, or remember a time I had.</li>
+                <li>For <em>duende</em>, the Spanish word for the deep sadness certain works of art can elicit, I looked at this Picasso painting while writing my poem, to imagine the experience more vividly.</li>
+                <li>In trying to relate to the words, I mostly found that the foreign, untranslatable words weren't foreign, untranslatable ideas.</li>
+                <li>I could understand and relate to all of them, to different degrees. But I'm only experiencing these words as a tourist, and probably can't experience <em>duende</em> with the same appreciation and complexity as a native Spanish speaker.</li>
+                <li>Still, seeking out untranslatable words and interpreting them in poetry showed me that just because I don't have a word for a thing, I can still share the thing. Language isn't <em>that</em> limiting.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="slide-row" id="slide-18">
+            <figure class="slide">
+              <button class="zoom" type="button" data-zoom="early-work/high-school/january-project/img/slides/slide-18.webp" data-caption="Slide 18 of 24: How to write poetry">
+                <img src="early-work/high-school/january-project/img/slides/slide-18.webp" alt="How to Write Poetry: Wordsworth's quote that poetry has its origin in emotion recollected in tranquillity, his four steps of observation, recollection, filtering, and composition, and two Mary Oliver quotes from A Poetry Handbook. With portraits of both poets." width="1600" height="900" loading="lazy" decoding="async">
+                <span class="hint">Click to enlarge</span>
+              </button>
+            </figure>
+            <div class="notes">
+              <p class="kicker">Slide 18 <span class="of">/ 24</span></p>
+              <h5>How to write poetry</h5>
+              <ul>
+                <li>Before writing, I read a lot of poetry. Two of my favorite poets are William Wordsworth and Mary Oliver, and I looked to them for advice too.</li>
+                <li>Wordsworth's four-step process for writing poetry starts with observation, then reflection, before composition.</li>
+                <li>In <em>A Poetry Handbook</em>, Mary Oliver describes walking through the woods jotting down things that came to her, and later composing those thoughts into a poem.</li>
+                <li>Both reflect before composing, so I tried to do that while writing my own poems. Oliver also writes about the sounds of words and their effect on the reader, so I was conscious of that too.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="slide-row" id="slide-19">
+            <figure class="slide">
+              <button class="zoom" type="button" data-zoom="early-work/high-school/january-project/img/slides/slide-19.webp" data-caption="Slide 19 of 24: Poem: Duende (Spanish)">
+                <img src="early-work/high-school/january-project/img/slides/slide-19.webp" alt="Slide with my poem for duende (Spanish), in two columns over a painting of a stormy sea." width="1600" height="900" loading="lazy" decoding="async">
+                <span class="hint">Click to enlarge</span>
+              </button>
+            </figure>
+            <div class="notes">
+              <p class="kicker">Slide 19 <span class="of">/ 24</span></p>
+              <h5>Poem: <em>Duende</em> (Spanish)</h5>
+              <ul>
+                <li>Here's my <em>duende</em> poem. I'm not sure how well I captured the idea of <em>duende</em>, but you can judge that for yourself.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="slide-row" id="slide-20">
+            <figure class="slide">
+              <button class="zoom" type="button" data-zoom="early-work/high-school/january-project/img/slides/slide-20.webp" data-caption="Slide 20 of 24: Poem: Koyaanisqatsi (Hopi)">
+                <img src="early-work/high-school/january-project/img/slides/slide-20.webp" alt="Slide with my poem for koyaanisqatsi (Hopi), in two columns over a photo of a stack of balanced stones." width="1600" height="900" loading="lazy" decoding="async">
+                <span class="hint">Click to enlarge</span>
+              </button>
+            </figure>
+            <div class="notes">
+              <p class="kicker">Slide 20 <span class="of">/ 24</span></p>
+              <h5>Poem: <em>Koyaanisqatsi</em> (Hopi)</h5>
+              <ul>
+                <li>For other poems, my interpretation was even more subjective. This is my poem for the Hopi word <em>koyaanisqatsi</em>.</li>
+                <li>I'll read it first. As you listen, try to guess what the word might mean.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="slide-row" id="slide-21">
+            <figure class="slide">
+              <button class="zoom" type="button" data-zoom="early-work/high-school/january-project/img/slides/slide-21.webp" data-caption="Slide 21 of 24: What koyaanisqatsi means">
+                <img src="early-work/high-school/january-project/img/slides/slide-21.webp" alt="Koyaanisqatsi: to the Hopi tribe in northeastern Arizona, this word essentially means corruption or life out of balance; it occurs when a whole society is living in an unbalanced way and has passed a tipping point." width="1600" height="900" loading="lazy" decoding="async">
+                <span class="hint">Click to enlarge</span>
+              </button>
+            </figure>
+            <div class="notes">
+              <p class="kicker">Slide 21 <span class="of">/ 24</span></p>
+              <h5>What <em>koyaanisqatsi</em> means</h5>
+              <ul>
+                <li><em>Koyaanisqatsi</em> essentially means “unbalanced life.” But it's larger than feeling that your own life is out of balance: it's when a whole culture is living in an unbalanced way and has reached a tipping point that requires a fresh start.</li>
+                <li>My interpretation was about capitalism and the climate, as you probably guessed.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="slide-row" id="slide-22">
+            <figure class="slide">
+              <button class="zoom" type="button" data-zoom="early-work/high-school/january-project/img/slides/slide-22.webp" data-caption="Slide 22 of 24: Poem: Kalpa (Sanskrit)">
+                <img src="early-work/high-school/january-project/img/slides/slide-22.webp" alt="Slide with my poem for kalpa (Sanskrit), in four columns over an image of a starry sky." width="1600" height="900" loading="lazy" decoding="async">
+                <span class="hint">Click to enlarge</span>
+              </button>
+            </figure>
+            <div class="notes">
+              <p class="kicker">Slide 22 <span class="of">/ 24</span></p>
+              <h5>Poem: <em>Kalpa</em> (Sanskrit)</h5>
+              <ul>
+                <li>This is the last poem I'll read: <em>kalpa</em>, a Sanskrit word.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="slide-row" id="slide-23">
+            <figure class="slide">
+              <button class="zoom" type="button" data-zoom="early-work/high-school/january-project/img/slides/slide-23.webp" data-caption="Slide 23 of 24: What kalpa means">
+                <img src="early-work/high-school/january-project/img/slides/slide-23.webp" alt="Kalpa: in Sanskrit, the passing of time on a grand, cosmological scale, tied to Hindu beliefs about the cyclical nature of existence." width="1600" height="900" loading="lazy" decoding="async">
+                <span class="hint">Click to enlarge</span>
+              </button>
+            </figure>
+            <div class="notes">
+              <p class="kicker">Slide 23 <span class="of">/ 24</span></p>
+              <h5>What <em>kalpa</em> means</h5>
+              <ul>
+                <li><em>Kalpa</em> means, roughly, the passage of time on a grand, cosmological scale.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="slide-row" id="slide-24">
+            <figure class="slide">
+              <button class="zoom" type="button" data-zoom="early-work/high-school/january-project/img/slides/slide-24.webp" data-caption="Slide 24 of 24: Conclusion">
+                <img src="early-work/high-school/january-project/img/slides/slide-24.webp" alt="Language is less of a prison, and more of a tool. It is as free as the human mind. Over an illustration of a head filled with gears." width="1600" height="900" loading="lazy" decoding="async">
+                <span class="hint">Click to enlarge</span>
+              </button>
+            </figure>
+            <div class="notes">
+              <p class="kicker">Slide 24 <span class="of">/ 24</span></p>
+              <h5>Conclusion</h5>
+              <ul>
+                <li>My hope was that by studying linguistic theories, and writing poetry to test the conceptual limits of the English language, I might better understand how language and thought interact.</li>
+                <li>From writing these poems and exploring this question, I concluded that language is less of a prison and more of a tool. Thanks to the malleability of language and the unrestrained nature of poetry, language is just as free as the human mind.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        </div>
+
+        <a class="back-link" href="misc-public.html">← Back to Misc</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="contact" id="contact">
+    <div class="wrap">
+      <p class="kicker">Get in touch</p>
+      <h2>Questions? Similar interests? Have I made a huge mistake? Let me know.</h2>
+      <a class="mail" href="mailto:marg0tm@stanford.edu">marg0tm@stanford.edu</a>
+      <div class="links">
+        <a href="cv.html">CV</a>
+        <a href="https://www.poldracklab.org/" target="_blank" rel="noopener">Poldrack Lab</a>
+        <a href="https://github.com/margot-mitchell" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.researchgate.net/profile/Margot-Mitchell" target="_blank" rel="noopener">ResearchGate</a>
+        <a href="https://osf.io/4p6kt" target="_blank" rel="noopener">OSF</a>
+        <a href="https://orcid.org/0009-0001-3048-2931" target="_blank" rel="noopener">ORCiD</a>
+        <a href="https://www.linkedin.com/in/margot-mitchell" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <div class="fine">
+        <span>© 2026 Margot Mitchell</span>
+        <span>Updated November 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Enlarged slide">
+    <img src="" alt="">
+    <div class="lb-bar">
+      <span id="lb-cap"></span>
+      <a href="" target="_blank" rel="noopener" id="lb-open">Open full size ↗</a>
+      <button type="button" id="lb-close">Close</button>
+    </div>
+  </dialog>
+
+  <script src="site.js"></script>
+  <script>
+    // This page only: slide highlighting and the progress line (top bar and lightbox are in site.js)
+    (function () {
+      // Highlight the notes for the slide in the middle of the screen
+      var deck = document.querySelector('.deck');
+      var rows = Array.prototype.slice.call(document.querySelectorAll('.slide-row'));
+      if ('IntersectionObserver' in window) {
+        deck.classList.add('js-on');
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) {
+              rows.forEach(function (r) { r.classList.toggle('is-active', r === e.target); });
+            }
+          });
+        }, { rootMargin: '-45% 0px -45% 0px' });
+        rows.forEach(function (r) { io.observe(r); });
+        rows[0].classList.add('is-active');
+      }
+
+      // Thin progress line under the top bar while you're in the slides
+      var prog = document.querySelector('.deck-progress');
+      var bar = document.querySelector('.topbar');
+      function onDeckScroll() {
+        prog.style.top = bar.getBoundingClientRect().height + 'px';
+        var r = deck.getBoundingClientRect();
+        var total = r.height - window.innerHeight * 0.5;
+        var done = Math.min(Math.max((window.innerHeight * 0.5 - r.top) / total, 0), 1);
+        prog.style.transform = 'scaleX(' + done + ')';
+        prog.classList.toggle('on', r.top < window.innerHeight * 0.5 && r.bottom > 0);
+      }
+      window.addEventListener('scroll', onDeckScroll, { passive: true });
+      window.addEventListener('resize', onDeckScroll);
+      onDeckScroll();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+
+  <script>try{if(localStorage.getItem("theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
+  <meta name="theme-color" content="#111216">
+
+  <meta name="robots" content="noindex, nofollow">
+  <title>Education · Margot Mitchell</title>
+  <meta name="description" content="Margot Mitchell’s undergraduate education at UC Berkeley (B.A. in Cognitive Science, minor in Data Science): coursework, class projects, and honors.">
+  <meta property="og:title" content="Education · Margot Mitchell">
+  <meta property="og:description" content="UC Berkeley, 2021–2024: B.A. in Cognitive Science, minor in Data Science. Coursework, class projects, and honors.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2317191e'/%3E%3Cline x1='7' y1='24' x2='25' y2='8' stroke='%238ea6ff' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='10' y1='12' x2='17' y2='19' stroke='%23ff8a6b' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
+  <style>
+
+    .ew-jump { margin: -1rem 0 3rem; font-size: 0.95rem; }
+    .honors-list .honor-term { color: var(--ink-2); }
+
+    .cw-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 2.5rem; margin-top: 0.9rem; }
+    .cw-group + .cw-group { margin-top: 1.4rem; }
+    .cw-group h5 { font: 500 0.95rem var(--serif); color: var(--ink); margin: 0 0 0.5rem; padding-bottom: 0.35rem; border-bottom: 1px solid var(--line-2); }
+    .cw-group ul { list-style: none; margin: 0; padding: 0; }
+    .cw-group li { font-size: 0.84rem; line-height: 1.35; color: var(--ink); padding: 0.22rem 0; }
+    .cw-code { font: 0.7rem var(--mono); letter-spacing: 0.03em; color: var(--ink-3); white-space: nowrap; margin-right: 0.35rem; }
+    @media (max-width: 900px) { .cw-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .cw-col:last-child { grid-column: 1 / -1; margin-top: 1.4rem; } }
+    @media (max-width: 560px) { .cw-grid { grid-template-columns: 1fr; } .cw-col + .cw-col { margin-top: 1.4rem; } }
+
+    .cp-list li.cp { padding: 0; }
+    .cp-item > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: minmax(0, 1fr) 1.6rem; gap: 1rem; align-items: start; padding: 0.95rem 0; }
+    .cp-item > summary::-webkit-details-marker { display: none; }
+    .cp-item > summary:hover .t { color: var(--within-ink); }
+    .cp-item .cp-head .t { display: block; transition: color 0.15s; }
+    .cp-item .plus { width: 1.35rem; height: 1.35rem; margin-top: 0.1rem; }
+    .cp-item .plus::before, .cp-item .plus::after { width: 0.5rem; }
+    .cp-body { padding: 0 2.6rem 1.1rem 0; }
+    .cp-body > .ew-desc:first-child { margin-top: 0; }
+    .sp-paper img { box-shadow: 0 1px 3px rgba(0,0,0,0.25); }
+    #undergraduate [id] { scroll-margin-top: 4.5rem; }
+    .ew-classes { margin-top: 0.75rem; }
+    .ew-classes li { font-size: 0.88rem; color: var(--ink-2); }
+    #undergraduate > .wrap > .sec-head { margin-bottom: 0.9rem; }
+    .edu-when { font-size: 0.95rem; letter-spacing: 0.07em; color: var(--ink-2); margin-bottom: 0.6rem; }
+
+    #undergraduate > .wrap > .sec-head h1 { font-size: clamp(1.4rem, 2.8vw, 1.7rem); line-height: 1.25; }
+    #coursework > .pub-group:first-child { margin-top: 0; }
+
+    #undergraduate .edu-when { font-size: 0.75rem; letter-spacing: 0.08em; }
+    #undergraduate .ew-sub { font-size: 1rem; margin-bottom: 1.6rem; }
+    .ew-jump { font-size: 0.875rem; }
+    .ew-project .pubs .t, .ew-project .ew-desc { font-size: 0.906rem; }
+    .ew-project .ew-meta { font-size: 0.75rem; }
+    .ew-project .ew-file { font-size: 0.85rem; }
+    .ew-project .app-name { font-size: 0.875rem; }
+
+    #honors .honors-list li { font-size: 0.906rem; padding: 0.5rem 0; }
+    #honors .honors-list .t { font-size: inherit; display: inline; }
+    #undergraduate .ew-more-end { margin-top: 2.25rem; font-size: 0.875rem; }
+
+    .cp-papers { list-style: none; margin: 0; padding: 0; }
+    .cp-papers li { padding: 0.2rem 0; border: 0; }
+    .cp-papers .ew-file { margin-top: 0; }
+    .cp-papers .when { font-size: 0.75rem; color: var(--ink-3); margin-left: 0.4rem; }
+  </style>
+</head>
+<body>
+
+  <header class="topbar" id="top">
+    <div class="wrap">
+      <a class="brand" href="index.html">Margot Mitchell</a>
+      <nav class="nav" aria-label="Pages">
+        <a href="index.html">About</a>
+        <a href="experience.html">Research</a>
+        <a href="papers.html">Papers</a>
+        <a href="interests.html">Interests</a>
+        <a href="misc-public.html">Misc</a>
+        <a href="cv.html">CV</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+
+    
+    <section class="block page-first ew-project" id="undergraduate">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+
+            <p class="kicker edu-when">August 2021–December 2024</p>
+            <h1>B.A. in Cognitive Science, minor in Data Science</h1>
+          </div>
+        </div>
+        <p class="ew-sub">University of California, Berkeley</p>
+        <p class="ew-jump"><a href="#course-projects">Projects</a> <span class="accent">·</span> <a href="#course-papers">Papers</a> <span class="accent">·</span> <a href="#honors">Awards &amp; honors</a> <span class="accent">·</span> <a href="#relevant-coursework">Relevant courses</a></p>
+
+        <div class="ew-part ew-groups" id="coursework">
+
+        <div class="pub-group" id="course-projects">
+          <h4>Projects</h4>
+          <ul class="pubs cp-list">
+            <li class="cp">
+              <details class="cp-item">
+                <summary>
+                  <span class="cp-head">
+                    <span class="t">Indecisiveness, self-esteem, and gender</span>
+                    <span class="ew-meta">R · Fall 2021 · Psychology 101: Research and Data Analysis in Psychology</span>
+                  </span>
+                  <span class="plus" aria-hidden="true"></span>
+                </summary>
+                <div class="cp-body">
+                  <span class="ew-desc">Designed my own survey study (N = 40) using standard self-esteem and indecisiveness scales, analyzed it, and wrote it up. The association between gender and indecisiveness became nonsignificant once self-esteem was added to the model, while self-esteem stayed a significant predictor, which suggests self-esteem may explain the gender difference.</span>
+                  <button type="button" class="link-btn ew-file" data-panel="paper-psych101" aria-haspopup="dialog">Read my first empirical psychology paper</button>
+                </div>
+              </details>
+            </li>
+
+            <li class="cp">
+              <details class="cp-item">
+                <summary>
+                  <span class="cp-head">
+                    <span class="t">R Shiny apps</span>
+                    <span class="ew-meta">R · Shiny · Spring 2023 · Statistics 133: Concepts in Computing with Data</span>
+                  </span>
+                  <span class="plus" aria-hidden="true"></span>
+                </summary>
+                <div class="cp-body">
+                  <div class="app-part">
+                    <span class="app-name">Harry Potter text analysis</span>
+                    <span class="ew-desc">An interactive app for the seven Harry Potter books: word frequencies across sets of tokens, and sentiment by book with a choice of lexicon (e.g., AFINN).</span>
+                    <details class="app-embed">
+                      <summary>Try the app here</summary>
+                      <div class="app-frame"><iframe src="https://3at08o-margot-mitchell.shinyapps.io/hw06/" title="Harry Potter text analysis, a Shiny app" loading="lazy"></iframe></div>
+                      <a class="ew-file" href="https://3at08o-margot-mitchell.shinyapps.io/hw06/" target="_blank" rel="noopener">Open the app in a new tab</a>
+                    </details>
+                  </div>
+                  <div class="app-part">
+                    <span class="app-name">Mortgage calculator</span>
+                    <span class="ew-desc">Set the home price, down payment, loan term, and interest rate to see a loan summary, a payment breakdown, an amortization graph, and the yearly amortization schedule.</span>
+                    <details class="app-embed">
+                      <summary>Try the app here</summary>
+                      <div class="app-frame"><iframe src="https://3at08o-margot-mitchell.shinyapps.io/MortgageCalculator/" title="Mortgage calculator, a Shiny app" loading="lazy"></iframe></div>
+                      <a class="ew-file" href="https://3at08o-margot-mitchell.shinyapps.io/MortgageCalculator/" target="_blank" rel="noopener">Open the app in a new tab</a>
+                    </details>
+                  </div>
+                </div>
+              </details>
+            </li>
+            <li class="cp">
+              <details class="cp-item">
+                <summary>
+                  <span class="cp-head">
+                    <span class="t">Survival analysis of cholangitis patients</span>
+                    <span class="ew-meta">R · Fall 2023 · Statistics C131A: Statistical Methods for Data Science</span>
+                  </span>
+                  <span class="plus" aria-hidden="true"></span>
+                </summary>
+                <div class="cp-body">
+                  <span class="ew-desc">Explanatory and predictive models of survival from the medical histories of more than 400 patients. I used stepwise variable selection to build a multiple linear regression model, fit a regression tree and a random forest, and compared the three by RMSE.</span>
+                </div>
+              </details>
+            </li>
+            <li class="cp">
+              <details class="cp-item">
+                <summary>
+                  <span class="cp-head">
+                    <span class="t">Exemplar, prototype, and connectionist models</span>
+                    <span class="ew-meta">Python · Fall 2023 · Cognitive Science C131: Computational Models of Cognition</span>
+                  </span>
+                  <span class="plus" aria-hidden="true"></span>
+                </summary>
+                <div class="cp-body">
+                  <span class="ew-desc">Implemented exemplar, prototype, and simple neural-network models using Hebbian learning, compared their predictions, and visualized the results.</span>
+                </div>
+              </details>
+            </li>
+
+            <li class="cp">
+              <details class="cp-item">
+                <summary>
+                  <span class="cp-head">
+                    <span class="t">Sleep education outreach on campus</span>
+                    <span class="ew-meta">Service project · Fall 2024 · Psychology 133: Psychology of Sleep</span>
+                  </span>
+                  <span class="plus" aria-hidden="true"></span>
+                </summary>
+                <div class="cp-body">
+                  <span class="ew-desc">For a service outreach project, we made cookies engraved with sleep facts and handed them out to students on campus, along with little printed pamphlets of sleep facts.</span>
+                  <button type="button" class="link-btn ew-file" data-panel="pamphlet-psych133" aria-haspopup="dialog">See our sleep-facts pamphlet</button>
+                </div>
+              </details>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pub-group" id="course-papers">
+          <h4>Papers</h4>
+          <ul class="pubs cp-list">
+
+            <li class="cp">
+              <details class="cp-item">
+                <summary>
+                  <span class="cp-head">
+                    <span class="t">Philosophy of feminism papers</span>
+                    <span class="ew-meta">Fall 2021 · Philosophy 119: Feminism and Philosophy</span>
+                  </span>
+                  <span class="plus" aria-hidden="true"></span>
+                </summary>
+                <div class="cp-body">
+                  <button type="button" class="link-btn ew-file" data-panel="paper-philos119" aria-haspopup="dialog">Read my paper on metaphysical traditionalism</button>
+                </div>
+              </details>
+            </li>
+
+            <li class="cp">
+              <details class="cp-item">
+                <summary>
+                  <span class="cp-head">
+                    <span class="t">The default mode network: depression and mindfulness</span>
+                    <span class="ew-meta">Summer 2022 · Psychology N110: Introduction to Biological Psychology</span>
+                  </span>
+                  <span class="plus" aria-hidden="true"></span>
+                </summary>
+                <div class="cp-body">
+                  <button type="button" class="link-btn ew-file" data-panel="paper-n110" aria-haspopup="dialog">Read my term paper</button>
+                </div>
+              </details>
+            </li>
+
+            <li class="cp">
+              <details class="cp-item">
+                <summary>
+                  <span class="cp-head">
+                    <span class="t">Philosophy of mind papers</span>
+                    <span class="ew-meta">Fall 2022 · Philosophy 3: The Nature of Mind</span>
+                  </span>
+                  <span class="plus" aria-hidden="true"></span>
+                </summary>
+                <div class="cp-body">
+                  <ul class="cp-papers">
+                    <li><button type="button" class="link-btn ew-file" data-panel="paper-cartesian-dualism" aria-haspopup="dialog">Read my paper on Cartesian dualism</button><span class="when">September 2022</span></li>
+                    <li><button type="button" class="link-btn ew-file" data-panel="paper-animal-minds" aria-haspopup="dialog">Read my paper on animal and plant minds</button><span class="when">October 2022</span></li>
+                    <li><button type="button" class="link-btn ew-file" data-panel="paper-turing-test" aria-haspopup="dialog">Read my paper on the Turing Test</button><span class="when">December 2022</span></li>
+                  </ul>
+                </div>
+              </details>
+            </li>
+
+            <li class="cp">
+              <details class="cp-item">
+                <summary>
+                  <span class="cp-head">
+                    <span class="t">Essays on language, love, and attention</span>
+                    <span class="ew-meta">Spring 2023 · Rhetoric R1B: The Craft of Writing</span>
+                  </span>
+                  <span class="plus" aria-hidden="true"></span>
+                </summary>
+                <div class="cp-body">
+                  <ul class="cp-papers">
+                    <li><button type="button" class="link-btn ew-file" data-panel="paper-rhetor" aria-haspopup="dialog">Read my essay on Annie Dillard’s “Total Eclipse”</button><span class="when">March 2023</span></li>
+                    <li><button type="button" class="link-btn ew-file" data-panel="paper-how-to-love" aria-haspopup="dialog">Read my final essay, “How To Love”</button><span class="when">May 2023</span></li>
+                  </ul>
+                </div>
+              </details>
+            </li>
+
+            <li class="cp">
+              <details class="cp-item">
+                <summary>
+                  <span class="cp-head">
+                    <span class="t">Extra credit papers on topics in cognitive modeling</span>
+                    <span class="ew-meta">Fall 2023 · Cognitive Science C131: Computational Models of Cognition</span>
+                  </span>
+                  <span class="plus" aria-hidden="true"></span>
+                </summary>
+                <div class="cp-body">
+                  <ul class="cp-papers">
+                    <li><button type="button" class="link-btn ew-file" data-panel="paper-marr" aria-haspopup="dialog">Read my essay on Marr’s levels of analysis</button><span class="when">October 2023</span></li>
+                    <li><button type="button" class="link-btn ew-file" data-panel="paper-past-tense" aria-haspopup="dialog">Read my paper on the past tense debate</button><span class="when">November 2023</span></li>
+                  </ul>
+                </div>
+              </details>
+            </li>
+
+            <li class="cp">
+              <details class="cp-item">
+                <summary>
+                  <span class="cp-head">
+                    <span class="t">Buddhist philosophy papers</span>
+                    <span class="ew-meta">Spring 2024 · Buddhist Studies C113: Buddhist Thought in India</span>
+                  </span>
+                  <span class="plus" aria-hidden="true"></span>
+                </summary>
+                <div class="cp-body">
+                  <ul class="cp-papers">
+                    <li><button type="button" class="link-btn ew-file" data-panel="paper-non-self" aria-haspopup="dialog">Read my paper on non-self</button><span class="when">February 2024</span></li>
+                    <li><button type="button" class="link-btn ew-file" data-panel="paper-rebirth" aria-haspopup="dialog">Read my paper on rebirth</button><span class="when">February 2024</span></li>
+                    <li><button type="button" class="link-btn ew-file" data-panel="paper-abhidharma" aria-haspopup="dialog">Read my paper on the Abhidharma</button><span class="when">April 2024</span></li>
+                    <li><button type="button" class="link-btn ew-file" data-panel="paper-twenty-verses" aria-haspopup="dialog">Read my paper on the Twenty Verses</button><span class="when">April 2024</span></li>
+                    <li><button type="button" class="link-btn ew-file" data-panel="paper-diamond-sutra" aria-haspopup="dialog">Read my paper on the Diamond Sūtra, emptiness, and Madhyamika</button><span class="when">April 2024</span></li>
+                  </ul>
+                </div>
+              </details>
+            </li>
+
+            <li class="cp">
+              <details class="cp-item">
+                <summary>
+                  <span class="cp-head">
+                    <span class="t">Observed perceptual anomaly in daily life</span>
+                    <span class="ew-meta">Spring 2024 · Cognitive Science C126: Perception</span>
+                  </span>
+                  <span class="plus" aria-hidden="true"></span>
+                </summary>
+                <div class="cp-body">
+                  <button type="button" class="link-btn ew-file" data-panel="paper-observation" aria-haspopup="dialog">Read my discussion of how motion adaptation and optic flow relate to a perceptual illusion I observed</button>
+                </div>
+              </details>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pub-group" id="honors">
+          <h4>Awards &amp; honors</h4>
+          <ul class="pubs honors-list">
+            <li><span class="t">Honors to Date,</span> <span class="honor-term">Fall 2021</span></li>
+            <li><span class="t">Honors to Date,</span> <span class="honor-term">Spring 2022</span></li>
+            <li><span class="t">Dean’s List,</span> <span class="honor-term">Spring 2022</span></li>
+            <li><span class="t">Dean’s List,</span> <span class="honor-term">Fall 2024</span></li>
+          </ul>
+        </div>
+
+        <div class="pub-group" id="relevant-coursework">
+
+          <h4>Relevant courses</h4>
+
+          
+          <div class="cw-grid">
+            <div class="cw-col">
+              <div class="cw-group">
+                <h5>Cognition</h5>
+                <ul>
+                  <li><span class="cw-code">COGSCI 1</span> Introduction to Cognitive Science</li>
+                  <li><span class="cw-code">COGSCI 115</span> Neuropsychology of Happiness</li>
+                  <li><span class="cw-code">COGSCI C126</span> Perception</li>
+                  <li><span class="cw-code">COGSCI C131</span> Computational Models of Cognition</li>
+                  <li><span class="cw-code">LINGUIS 100</span> Introduction to Linguistic Science</li>
+                  <li><span class="cw-code">MCELLBI C61</span> Brain, Mind, and Behavior</li>
+                  <li><span class="cw-code">PHILOS 3</span> The Nature of Mind</li>
+                  <li><span class="cw-code">PSYCH 101</span> Research and Data Analysis in Psychology</li>
+                  <li><span class="cw-code">PSYCH 133</span> Psychology of Sleep</li>
+                  <li><span class="cw-code">PSYCH 160</span> Social Psychology</li>
+                  <li><span class="cw-code">PSYCH N110</span> Introduction to Biological Psychology</li>
+                </ul>
+              </div>
+            </div>
+            <div class="cw-col">
+              <div class="cw-group">
+                <h5>Math</h5>
+                <ul>
+                  <li><span class="cw-code">MATH 16A</span> Analytic Geometry and Calculus</li>
+                  <li><span class="cw-code">MATH 55</span> Discrete Mathematics</li>
+                  <li><span class="cw-code">STAT C131A</span> Statistical Methods for Data Science</li>
+                </ul>
+              </div>
+              <div class="cw-group">
+                <h5>Programming</h5>
+                <ul>
+                  <li><span class="cw-code">DATA C8</span> Foundations of Data Science</li>
+                  <li><span class="cw-code">DATA C88C</span> Computational Structures in Data Science</li>
+                  <li><span class="cw-code">STAT 133</span> Concepts in Computing with Data</li>
+                </ul>
+              </div>
+            </div>
+            <div class="cw-col">
+              <div class="cw-group">
+                <h5>Philosophy, history, &amp; other humanities</h5>
+                <ul>
+                  <li><span class="cw-code">ANTHRO 3AC</span> Introduction to Social/Cultural Anthropology</li>
+                  <li><span class="cw-code">BUDDSTD C113</span> Buddhist Thought in India</li>
+                  <li><span class="cw-code">DATA C104</span> Human Contexts and Ethics of Data</li>
+                  <li><span class="cw-code">ECON 2</span> Introduction to Economics</li>
+                  <li><span class="cw-code">INFO 188</span> Behind the Data: Humans and Values</li>
+                  <li><span class="cw-code">PHILOS 119</span> Feminism and Philosophy</li>
+                  <li><span class="cw-code">RHETOR R1B</span> The Craft of Writing</li>
+                  <li><span class="cw-code">SOCIOL C126</span> Sex, Death, and Data</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="contact" id="contact">
+    <div class="wrap">
+      <p class="kicker">Get in touch</p>
+      <h2>Questions? Similar interests? Have I made a huge mistake? Let me know.</h2>
+      <a class="mail" href="mailto:marg0tm@stanford.edu">marg0tm@stanford.edu</a>
+      <div class="links">
+        <a href="cv.html">CV</a>
+        <a href="https://www.poldracklab.org/" target="_blank" rel="noopener">Poldrack Lab</a>
+        <a href="https://github.com/margot-mitchell" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.researchgate.net/profile/Margot-Mitchell" target="_blank" rel="noopener">ResearchGate</a>
+        <a href="https://osf.io/4p6kt" target="_blank" rel="noopener">OSF</a>
+        <a href="https://orcid.org/0009-0001-3048-2931" target="_blank" rel="noopener">ORCiD</a>
+        <a href="https://www.linkedin.com/in/margot-mitchell" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <div class="fine">
+        <span>© 2026 Margot Mitchell</span>
+        <span>Updated November 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="side-panel sp-wide" id="paper-psych101" aria-labelledby="paper-psych101-title">
+    <div class="sp-head">
+      <p class="kicker" id="paper-psych101-title">Indecisiveness, self-esteem, and gender · Fall 2021</p>
+      <button type="button" class="sp-close" data-close>Close</button>
+    </div>
+    <div class="sp-body">
+      <p class="sp-lead"><a href="early-work/berkeley-undergrad/coursework/projects/PSYCH-101/Indecisiveness%2C%20Self-Esteem%2C%20and%20Gender.pdf" download="Mitchell-Indecisiveness-Self-Esteem-and-Gender.pdf">Download the PDF</a> (15 pages)</p>
+      <div class="sp-slides sp-paper">
+        <img src="early-work/berkeley-undergrad/coursework/projects/PSYCH-101/pages/page-01.webp" alt="Page 1 of 15: title page of the paper." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/projects/PSYCH-101/pages/page-02.webp" alt="Page 2 of 15 of the paper." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/projects/PSYCH-101/pages/page-03.webp" alt="Page 3 of 15 of the paper." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/projects/PSYCH-101/pages/page-04.webp" alt="Page 4 of 15 of the paper." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/projects/PSYCH-101/pages/page-05.webp" alt="Page 5 of 15 of the paper." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/projects/PSYCH-101/pages/page-06.webp" alt="Page 6 of 15 of the paper." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/projects/PSYCH-101/pages/page-07.webp" alt="Page 7 of 15 of the paper." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/projects/PSYCH-101/pages/page-08.webp" alt="Page 8 of 15 of the paper." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/projects/PSYCH-101/pages/page-09.webp" alt="Page 9 of 15 of the paper." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/projects/PSYCH-101/pages/page-10.webp" alt="Page 10 of 15 of the paper." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/projects/PSYCH-101/pages/page-11.webp" alt="Page 11 of 15 of the paper." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/projects/PSYCH-101/pages/page-12.webp" alt="Page 12 of 15 of the paper." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/projects/PSYCH-101/pages/page-13.webp" alt="Page 13 of 15 of the paper." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/projects/PSYCH-101/pages/page-14.webp" alt="Page 14 of 15 of the paper." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/projects/PSYCH-101/pages/page-15.webp" alt="Page 15 of 15 of the paper." width="1400" height="1812" loading="lazy">
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="side-panel sp-wide" id="paper-observation" aria-labelledby="paper-observation-title">
+    <div class="sp-head">
+      <p class="kicker" id="paper-observation-title">Observed perceptual anomaly in daily life · Spring 2024</p>
+      <button type="button" class="sp-close" data-close>Close</button>
+    </div>
+    <div class="sp-body">
+      <p class="sp-lead"><a href="early-work/berkeley-undergrad/coursework/papers/COGSCI-C126/Observation-Paper.pdf" download="Mitchell-Peak-Perspectives-Observation-Paper.pdf">Download the PDF</a> (5 pages)</p>
+      <div class="sp-slides sp-paper">
+        <img src="early-work/berkeley-undergrad/coursework/papers/COGSCI-C126/pages/page-01.webp" alt="Page 1 of 5: title page of the paper." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/COGSCI-C126/pages/page-02.webp" alt="Page 2 of 5 of the paper." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/COGSCI-C126/pages/page-03.webp" alt="Page 3 of 5 of the paper." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/COGSCI-C126/pages/page-04.webp" alt="Page 4 of 5 of the paper." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/COGSCI-C126/pages/page-05.webp" alt="Page 5 of 5 of the paper." width="1400" height="1812" loading="lazy">
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="side-panel sp-wide" id="paper-non-self" aria-labelledby="paper-non-self-title">
+    <div class="sp-head">
+      <p class="kicker" id="paper-non-self-title">Non-self · February 2024</p>
+      <button type="button" class="sp-close" data-close>Close</button>
+    </div>
+    <div class="sp-body">
+      <p class="sp-lead"><a href="early-work/berkeley-undergrad/coursework/papers/BUDDHST-C113/Assignment%205_%20Non-self.pdf" download="Mitchell-Non-self.pdf">Download the PDF</a> (3 pages)</p>
+      <div class="sp-slides sp-paper">
+        <img src="early-work/berkeley-undergrad/coursework/papers/BUDDHST-C113/pages/non-self/page-01.webp" alt="Page 1 of 3 of the paper: first page, with the title." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/BUDDHST-C113/pages/non-self/page-02.webp" alt="Page 2 of 3 of the paper." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/BUDDHST-C113/pages/non-self/page-03.webp" alt="Page 3 of 3 of the paper." width="1400" height="1812" loading="lazy">
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="side-panel sp-wide" id="paper-abhidharma" aria-labelledby="paper-abhidharma-title">
+    <div class="sp-head">
+      <p class="kicker" id="paper-abhidharma-title">Abhidharma · April 2024</p>
+      <button type="button" class="sp-close" data-close>Close</button>
+    </div>
+    <div class="sp-body">
+      <p class="sp-lead"><a href="early-work/berkeley-undergrad/coursework/papers/BUDDHST-C113/Assignment%209_%20Abhidharma.pdf" download="Mitchell-Abhidharma.pdf">Download the PDF</a> (2 pages)</p>
+      <div class="sp-slides sp-paper">
+        <img src="early-work/berkeley-undergrad/coursework/papers/BUDDHST-C113/pages/abhidharma/page-01.webp" alt="Page 1 of 2 of the paper: first page, with the title." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/BUDDHST-C113/pages/abhidharma/page-02.webp" alt="Page 2 of 2 of the paper." width="1400" height="1812" loading="lazy">
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="side-panel sp-wide" id="paper-twenty-verses" aria-labelledby="paper-twenty-verses-title">
+    <div class="sp-head">
+      <p class="kicker" id="paper-twenty-verses-title">The Twenty Verses · April 2024</p>
+      <button type="button" class="sp-close" data-close>Close</button>
+    </div>
+    <div class="sp-body">
+      <p class="sp-lead"><a href="early-work/berkeley-undergrad/coursework/papers/BUDDHST-C113/Assignment%2010_%20The%20Twenty%20Verses.pdf" download="Mitchell-The-Twenty-Verses.pdf">Download the PDF</a> (2 pages)</p>
+      <div class="sp-slides sp-paper">
+        <img src="early-work/berkeley-undergrad/coursework/papers/BUDDHST-C113/pages/twenty-verses/page-01.webp" alt="Page 1 of 2 of the paper: first page, with the title." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/BUDDHST-C113/pages/twenty-verses/page-02.webp" alt="Page 2 of 2 of the paper." width="1400" height="1812" loading="lazy">
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="side-panel sp-wide" id="paper-diamond-sutra" aria-labelledby="paper-diamond-sutra-title">
+    <div class="sp-head">
+      <p class="kicker" id="paper-diamond-sutra-title">The Diamond Sūtra, emptiness, and Madhyamika · April 2024</p>
+      <button type="button" class="sp-close" data-close>Close</button>
+    </div>
+    <div class="sp-body">
+      <p class="sp-lead"><a href="early-work/berkeley-undergrad/coursework/papers/BUDDHST-C113/Assignment%2011_%20Diamond%20S%C5%ABtra.%20Emptiness%20and%20Madhyamika.pdf" download="Mitchell-Diamond-Sutra-Emptiness-and-Madhyamika.pdf">Download the PDF</a> (2 pages)</p>
+      <div class="sp-slides sp-paper">
+        <img src="early-work/berkeley-undergrad/coursework/papers/BUDDHST-C113/pages/diamond-sutra/page-01.webp" alt="Page 1 of 2 of the paper: first page, with the title." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/BUDDHST-C113/pages/diamond-sutra/page-02.webp" alt="Page 2 of 2 of the paper." width="1400" height="1812" loading="lazy">
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="side-panel sp-wide" id="paper-n110" aria-labelledby="paper-n110-title">
+    <div class="sp-head">
+      <p class="kicker" id="paper-n110-title">The default mode network: depression and mindfulness · Summer 2022</p>
+      <button type="button" class="sp-close" data-close>Close</button>
+    </div>
+    <div class="sp-body">
+      <p class="sp-lead"><a href="early-work/berkeley-undergrad/coursework/papers/PSYCH-N110/Term%20Paper.pdf" download="Mitchell-Default-Mode-Network-Depression-and-Mindfulness.pdf">Download the PDF</a> (4 pages)</p>
+      <div class="sp-slides sp-paper">
+        <img src="early-work/berkeley-undergrad/coursework/papers/PSYCH-N110/pages/page-01.webp" alt="Page 1 of 4 of the paper: first page, with the title." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/PSYCH-N110/pages/page-02.webp" alt="Page 2 of 4 of the paper." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/PSYCH-N110/pages/page-03.webp" alt="Page 3 of 4 of the paper." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/PSYCH-N110/pages/page-04.webp" alt="Page 4 of 4 of the paper." width="1400" height="1812" loading="lazy">
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="side-panel sp-wide" id="pamphlet-psych133" aria-labelledby="pamphlet-psych133-title">
+    <div class="sp-head">
+      <p class="kicker" id="pamphlet-psych133-title">Our sleep-facts pamphlet · Fall 2024</p>
+      <button type="button" class="sp-close" data-close>Close</button>
+    </div>
+    <div class="sp-body">
+      <div class="sp-slides">
+        <img src="early-work/berkeley-undergrad/coursework/projects/PSYCH-133/sleep-facts-pamphlet.webp" alt="A purple sleep-facts infographic with a teddy bear: four questions answered (coffee and alertness, caffeine and circadian rhythm, beauty sleep, catching up on sleep), a timeline of sleep stages from 22:00 to 09:00, and a column of “Did you know?” facts." width="2000" height="1126" loading="lazy">
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="side-panel sp-wide" id="paper-cartesian-dualism" aria-labelledby="paper-cartesian-dualism-title">
+    <div class="sp-head">
+      <p class="kicker" id="paper-cartesian-dualism-title">Cartesian dualism and beyond · September 2022</p>
+      <button type="button" class="sp-close" data-close>Close</button>
+    </div>
+    <div class="sp-body">
+      <p class="sp-lead"><a href="early-work/berkeley-undergrad/coursework/papers/PHILOS-3/Assignment%201.pdf" download="Mitchell-Cartesian-Dualism-and-Beyond.pdf">Download the PDF</a> (2 pages)</p>
+      <div class="sp-slides sp-paper">
+        <img src="early-work/berkeley-undergrad/coursework/papers/PHILOS-3/pages/cartesian-dualism/page-01.webp" alt="Page 1 of 2 of the paper: first page, with the title." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/PHILOS-3/pages/cartesian-dualism/page-02.webp" alt="Page 2 of 2 of the paper." width="1400" height="1812" loading="lazy">
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="side-panel sp-wide" id="paper-animal-minds" aria-labelledby="paper-animal-minds-title">
+    <div class="sp-head">
+      <p class="kicker" id="paper-animal-minds-title">Animal and plant minds · October 2022</p>
+      <button type="button" class="sp-close" data-close>Close</button>
+    </div>
+    <div class="sp-body">
+      <p class="sp-lead"><a href="early-work/berkeley-undergrad/coursework/papers/PHILOS-3/Assignment%202.pdf" download="Mitchell-Animal-and-Plant-Minds.pdf">Download the PDF</a> (2 pages)</p>
+      <div class="sp-slides sp-paper">
+        <img src="early-work/berkeley-undergrad/coursework/papers/PHILOS-3/pages/animal-minds/page-01.webp" alt="Page 1 of 2 of the paper: first page, with the title." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/PHILOS-3/pages/animal-minds/page-02.webp" alt="Page 2 of 2 of the paper." width="1400" height="1812" loading="lazy">
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="side-panel sp-wide" id="paper-turing-test" aria-labelledby="paper-turing-test-title">
+    <div class="sp-head">
+      <p class="kicker" id="paper-turing-test-title">The Turing Test · December 2022</p>
+      <button type="button" class="sp-close" data-close>Close</button>
+    </div>
+    <div class="sp-body">
+      <p class="sp-lead"><a href="early-work/berkeley-undergrad/coursework/papers/PHILOS-3/Assignment%204.pdf" download="Mitchell-The-Turing-Test.pdf">Download the PDF</a> (3 pages)</p>
+      <div class="sp-slides sp-paper">
+        <img src="early-work/berkeley-undergrad/coursework/papers/PHILOS-3/pages/turing-test/page-01.webp" alt="Page 1 of 3 of the paper: first page, with the title." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/PHILOS-3/pages/turing-test/page-02.webp" alt="Page 2 of 3 of the paper." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/PHILOS-3/pages/turing-test/page-03.webp" alt="Page 3 of 3 of the paper." width="1400" height="1812" loading="lazy">
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="side-panel sp-wide" id="paper-rebirth" aria-labelledby="paper-rebirth-title">
+    <div class="sp-head">
+      <p class="kicker" id="paper-rebirth-title">Rebirth according to Buddhism · February 2024</p>
+      <button type="button" class="sp-close" data-close>Close</button>
+    </div>
+    <div class="sp-body">
+      <p class="sp-lead"><a href="early-work/berkeley-undergrad/coursework/papers/BUDDHST-C113/Assignment%206_%20Rebirth%20According%20to%20Buddhism.pdf" download="Mitchell-Rebirth-According-to-Buddhism.pdf">Download the PDF</a> (3 pages)</p>
+      <div class="sp-slides sp-paper">
+        <img src="early-work/berkeley-undergrad/coursework/papers/BUDDHST-C113/pages/rebirth/page-01.webp" alt="Page 1 of 3 of the paper: first page, with the title." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/BUDDHST-C113/pages/rebirth/page-02.webp" alt="Page 2 of 3 of the paper." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/BUDDHST-C113/pages/rebirth/page-03.webp" alt="Page 3 of 3 of the paper." width="1400" height="1812" loading="lazy">
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="side-panel sp-wide" id="paper-philos119" aria-labelledby="paper-philos119-title">
+    <div class="sp-head">
+      <p class="kicker" id="paper-philos119-title">Making space for feminist metaphysical traditionalism · Fall 2021</p>
+      <button type="button" class="sp-close" data-close>Close</button>
+    </div>
+    <div class="sp-body">
+      <p class="sp-lead"><a href="early-work/berkeley-undergrad/coursework/papers/PHILOS-119/Paper%20D.pdf" download="Mitchell-Feminist-Metaphysical-Traditionalism.pdf">Download the PDF</a> (3 pages)</p>
+      <div class="sp-slides sp-paper">
+        <img src="early-work/berkeley-undergrad/coursework/papers/PHILOS-119/pages/page-01.webp" alt="Page 1 of 3 of the paper: first page, with the title." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/PHILOS-119/pages/page-02.webp" alt="Page 2 of 3 of the paper." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/PHILOS-119/pages/page-03.webp" alt="Page 3 of 3 of the paper." width="1400" height="1812" loading="lazy">
+      </div>
+    </div>
+  </dialog>
+  <dialog class="side-panel sp-wide" id="paper-rhetor" aria-labelledby="paper-rhetor-title">
+    <div class="sp-head">
+      <p class="kicker" id="paper-rhetor-title">Annie Dillard’s “Total Eclipse” · March 2023</p>
+      <button type="button" class="sp-close" data-close>Close</button>
+    </div>
+    <div class="sp-body">
+      <p class="sp-lead"><a href="early-work/berkeley-undergrad/coursework/papers/RHETOR-R1B/Focused-Exercise-2.pdf" download="Mitchell-Annie-Dillard-Total-Eclipse.pdf">Download the PDF</a> (5 pages)</p>
+      <div class="sp-slides sp-paper">
+        <img src="early-work/berkeley-undergrad/coursework/papers/RHETOR-R1B/pages/page-01.webp" alt="Page 1 of 5 of the paper: first page, with the title." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/RHETOR-R1B/pages/page-02.webp" alt="Page 2 of 5 of the paper." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/RHETOR-R1B/pages/page-03.webp" alt="Page 3 of 5 of the paper." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/RHETOR-R1B/pages/page-04.webp" alt="Page 4 of 5 of the paper." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/RHETOR-R1B/pages/page-05.webp" alt="Page 5 of 5 of the paper." width="1400" height="1812" loading="lazy">
+      </div>
+    </div>
+  </dialog>
+  <dialog class="side-panel sp-wide" id="paper-how-to-love" aria-labelledby="paper-how-to-love-title">
+    <div class="sp-head">
+      <p class="kicker" id="paper-how-to-love-title">How to love · May 2023</p>
+      <button type="button" class="sp-close" data-close>Close</button>
+    </div>
+    <div class="sp-body">
+      <p class="sp-lead"><a href="early-work/berkeley-undergrad/coursework/papers/RHETOR-R1B/How-To-Love.pdf" download="Mitchell-How-To-Love.pdf">Download the PDF</a> (4 pages)</p>
+      <div class="sp-slides sp-paper">
+        <img src="early-work/berkeley-undergrad/coursework/papers/RHETOR-R1B/pages-how-to-love/page-01.webp" alt="Page 1 of 4 of the essay: first page, with the title." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/RHETOR-R1B/pages-how-to-love/page-02.webp" alt="Page 2 of 4 of the essay." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/RHETOR-R1B/pages-how-to-love/page-03.webp" alt="Page 3 of 4 of the essay." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/RHETOR-R1B/pages-how-to-love/page-04.webp" alt="Page 4 of 4 of the essay." width="1400" height="1812" loading="lazy">
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="side-panel sp-wide" id="paper-marr" aria-labelledby="paper-marr-title">
+    <div class="sp-head">
+      <p class="kicker" id="paper-marr-title">Marr’s levels of analysis: the Hardcastles’ argument · October 2023</p>
+      <button type="button" class="sp-close" data-close>Close</button>
+    </div>
+    <div class="sp-body">
+      <p class="sp-lead"><a href="early-work/berkeley-undergrad/coursework/papers/COGSCI-C131/Marr-Levels-of-Analysis.pdf" download="Mitchell-Marr-Levels-of-Analysis.pdf">Download the PDF</a> (3 pages)</p>
+      <div class="sp-slides sp-paper">
+        <img src="early-work/berkeley-undergrad/coursework/papers/COGSCI-C131/pages/marr/page-01.webp" alt="Page 1 of 3 of the paper: first page, with the title." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/COGSCI-C131/pages/marr/page-02.webp" alt="Page 2 of 3 of the paper." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/COGSCI-C131/pages/marr/page-03.webp" alt="Page 3 of 3 of the paper." width="1400" height="1812" loading="lazy">
+      </div>
+    </div>
+  </dialog>
+  <dialog class="side-panel sp-wide" id="paper-past-tense" aria-labelledby="paper-past-tense-title">
+    <div class="sp-head">
+      <p class="kicker" id="paper-past-tense-title">The past tense debate · November 2023</p>
+      <button type="button" class="sp-close" data-close>Close</button>
+    </div>
+    <div class="sp-body">
+      <p class="sp-lead"><a href="early-work/berkeley-undergrad/coursework/papers/COGSCI-C131/Past-Tense-Debate.pdf" download="Mitchell-Past-Tense-Debate.pdf">Download the PDF</a> (2 pages)</p>
+      <div class="sp-slides sp-paper">
+        <img src="early-work/berkeley-undergrad/coursework/papers/COGSCI-C131/pages/past-tense/page-01.webp" alt="Page 1 of 2 of the paper: first page, with the title." width="1400" height="1812" loading="lazy">
+        <img src="early-work/berkeley-undergrad/coursework/papers/COGSCI-C131/pages/past-tense/page-02.webp" alt="Page 2 of 2 of the paper." width="1400" height="1812" loading="lazy">
+      </div>
+    </div>
+  </dialog>
+  <script src="site.js"></script>
+</body>
+</html>
